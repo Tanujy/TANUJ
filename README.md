@@ -29,7 +29,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Open%20Mailbox%20with%20Lowered%20Flag.png" alt="Open Mailbox with Lowered Flag" width="25" height="25" /> Connect with Me
 
-- [ <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="100">](https://www.linkedin.com/in/tanuj-yadav-34aab02a1?utm_source=share_via&utm_content=profile&utm_medium=member_android )[<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" alt="E-Mail" width="100" height="100" />](tanujy2311@gmail.com)
+- [ <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="100">](https://www.linkedin.com/in/tanuj-yadav-34aab02a1?utm_source=share_via&utm_content=profile&utm_medium=member_android )[<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" alt="E-Mail" width="100" height="100" />](mailto:tanuj23@proton.me)
 
 ## 💬 Quote
 > Just like in football, in coding too — every pass counts, every goal matters.
